@@ -1,5 +1,10 @@
 # Primitive solutions of V⁴ + pY² = Z⁵ with even Z for p = 31, 71
 
+OpenAI’s GPT models developed the mathematical proof, wrote the paper
+and produced the Lean formalization and both verification programs.
+Xan Morice-Atkinson prompted the models, asked follow-up questions
+and coordinated the submission.
+
 For positive integers V, Y and Z with gcd(V, pY) = 1 and Z even, the
 following list is complete.
 
@@ -95,10 +100,12 @@ The programs share PARI for number field arithmetic.
 | Surviving increments modulo p | 0, 3 | 0 |
 | Unique slope after lifting | −1 | −373/409 |
 
-## Attribution
+## Attribution and citation
 
-The proof and verification programs by Xan Morice-Atkinson accompany the
-paper of the same title and are available under the [MIT license](LICENSE).
-Astra and ChatGPT/Codex assisted with the mathematical arguments and
-calculations. Codex produced the Lean formalization and helped write the
-verification programs. See [CITATION.cff](CITATION.cff) for citation metadata.
+Astra, ChatGPT and Codex carried out the literature search, computations
+and review. Codex wrote the Lean proof and both Python programs.
+The [archived release](https://doi.org/10.5281/zenodo.25329515) lists
+Xan Morice-Atkinson, the human submitter, in its citation metadata.
+
+The proof and verification programs are available under the
+[MIT license](LICENSE). See [CITATION.cff](CITATION.cff) for citation metadata.

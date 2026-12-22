@@ -11,6 +11,9 @@ abstract: >-
   Lean 4 proof of the classification of positive integer solutions of
   V⁴ + pY² = Z⁵ for p in {31, 71}, even Z and gcd(V,pY) = 1.
   Includes two Python programs for checking the computations in the paper.
+  OpenAI's GPT models developed the proof, wrote the paper and produced
+  the Lean formalization and both verification programs. Xan Morice-Atkinson
+  prompted the models, asked follow-up questions and coordinated the submission.
 keywords:
   - Diophantine equations
   - number theory
