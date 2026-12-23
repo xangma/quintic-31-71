@@ -1,5 +1,7 @@
 # Primitive solutions of V⁴ + pY² = Z⁵ with even Z for p = 31, 71
 
+[Read the paper on Hexagon](https://hexagonmath.org/2612.06144) (hexagon:2612.06144).
+
 OpenAI’s GPT models developed the mathematical proof, wrote the paper
 and produced the Lean formalization and both verification programs.
 Xan Morice-Atkinson prompted the models, asked follow-up questions
